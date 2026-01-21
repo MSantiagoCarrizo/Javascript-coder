@@ -27,7 +27,7 @@ const mostrarProductos = function () {
 const incluirAlCarrito = function () {
   let carrito = prompt("Pon el número (id) del producto que desees comprar")
 
-  // Validar que sea un número entero
+  // Validar que sea un número real
   if (isNaN(carrito)) {
     alert("Debes ingresar un número válido");
     return;
